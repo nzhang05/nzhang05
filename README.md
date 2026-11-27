@@ -6,6 +6,10 @@
 - **[RaceIQ](https://github.com/nzhang05/raceiq-app)** · Race debriefs and race plans for runners and cyclists. A deterministic engine handles pacing and fueling, and Claude only writes the narrative. React, Supabase, English and French. [Try it live](https://raceiq-app-mr8i.vercel.app).
 - **Nodal** (repo going public soon) · Ask plain-English questions about PJM and NYISO power, gas and carbon markets. The LLM never does math or writes SQL; a deterministic engine does, and every number gets a source. Python, FastAPI, TimescaleDB, Next.js.
 
+**Freelance**
+
+- **[PULPO Production](https://github.com/nzhang05/pulpo)** · A bilingual English and French website for an event production business, hand-written in HTML, CSS and JavaScript and hosted on Cloudflare. Live at [pulpoproduction.com](https://pulpoproduction.com).
+
 **Tools I use most**
 
 Python, TypeScript, Java, PostgreSQL, React, FastAPI, Celery, RabbitMQ, AWS
