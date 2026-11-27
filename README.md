@@ -1,9 +1,5 @@
 ### Hi, I'm Noah
 
-I'm a senior software engineer at FactSet, where I built and own an AI product that turns unstructured financial documents into data analysts actually trust and publish. Before that I wrote Java for trading systems at Galatea Associates and built power price forecasts for traders at Mercuria.
-
-Most of my side projects are about energy markets and the grid.
-
 **What I'm building**
 
 - **[can-the-grid-keep-up](https://github.com/nzhang05/can-the-grid-keep-up)** · An open, reproducible model of how much power Texas's planned data centers will need and whether ERCOT can serve them in every hour. Python, DuckDB, Streamlit.
@@ -16,6 +12,6 @@ Python, TypeScript, Java, PostgreSQL, React, FastAPI, Celery, RabbitMQ, AWS
 
 **Elsewhere**
 
-Based in Nice, France (US and EU citizen). When I'm not coding I'm usually out bikepacking or trail running.
+When I'm not coding I'm usually out bikepacking or trail running with Tout Terrain Club.
 
 zhang.noahb@gmail.com
